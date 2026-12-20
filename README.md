@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @ivanjumingx
-- 👀 I’m interested in UI/UX Design
-- 🌱 I’m currently learning Backend Development
-- 💞️ I’m looking to collaborate on projects that bridge the gap between intuitive design and robust backend systems, particularly in the areas of educational platforms and mobile money transfer apps.
-- 📫 How to reach me: You can reach me via email at minglebiney@gmail.com or connect with me on LinkedIn. 
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: When I'm not designing or coding, I love exploring nature trails and capturing scenic landscapes with my camera.
+# Hi, I’m Mingle Biney
 
-<!---
-ivanjumingx/ivanjumingx is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build backend software and run live production for church services. I’m especially interested in tools that help volunteers catch mistakes before a service starts.
+
+## What I’m working on
+
+One question I want a media operator to be able to answer before Sunday is **“Which presentations in this playlist have no slides?”**
+
+I’ve been testing a private, read-only ProPresenter connector that lets me inspect playlists, presentations and slide counts. The operator can review the results and decide what to change in ProPresenter.
+
+## Selected public work
+
+| Project | What you’ll find |
+| --- | --- |
+| [Social Media API](https://github.com/ivanjumingx/social_media_api) | My ALX backend capstone. I used Django REST Framework to model posts, follows and a feed based on who you follow. |
+| [Database exercises](https://github.com/ivanjumingx/Intro_to_DB) | MySQL scripts for a bookstore database and a Python exercise for connecting to MySQL. |
+| [Python exercises](https://github.com/ivanjumingx/alx_be_python) | Practice with control flow, functions, data structures and object-oriented programming. |
+
+## Beyond the code
+
+I work with ProPresenter, vMix, NDI and QLC+ for live services. I also shoot photos and video, so I get to see how decisions at the computer look on camera.
+
+I’d love to hear from people building open-source tools for live production. What do you still check by hand before going live?
